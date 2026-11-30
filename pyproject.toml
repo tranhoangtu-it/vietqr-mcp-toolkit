@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vietqr-mcp-toolkit"
+version = "1.0.0"
+description = "Zero-dependency Model Context Protocol (MCP) Server & Python CLI for Vietnam Napas247 VietQR payment links and print-ready freelance A4 HTML invoices."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "tranhoangtu-it" }
+]
+keywords = ["mcp", "mcp-server", "vietqr", "napas247", "vietnam", "invoice", "ai-agents"]
+
+[project.urls]
+Homepage = "https://github.com/tranhoangtu-it/vietqr-mcp-toolkit"
+LiveTools = "https://tranhoangtu-it.github.io/kiemtien247-store/tools/vietqr-generator.html"
+
+[project.scripts]
+vietqr-mcp = "vietqr_mcp:main"

@@ -1,0 +1,116 @@
+{
+  "version": "v1.1.0",
+  "entity": {
+    "type": "individual",
+    "role": "maintainer",
+    "name": "Tran Hoang Tu",
+    "email": "tranhoangtu.it@gmail.com",
+    "description": "Independent open-source developer building zero-dependency developer security scanners, Model Context Protocol (MCP) servers, and free creator/fintech web utilities.",
+    "webpageUrl": {
+      "url": "https://tranhoangtu-it.github.io/kiemtien247-store/"
+    }
+  },
+  "projects": [
+    {
+      "guid": "vietqr-mcp-toolkit",
+      "name": "VietQR MCP Toolkit",
+      "description": "Zero-dependency Model Context Protocol (MCP) server and Python CLI for EMVCo / Napas247 VietQR payment payload generation, CRC16-CCITT verification, and bank deeplinks.",
+      "webpageUrl": {
+        "url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/vietqr-generator.html"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/tranhoangtu-it/vietqr-mcp-toolkit",
+        "wellKnown": "https://github.com/tranhoangtu-it/vietqr-mcp-toolkit/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "api",
+        "artificial-intelligence",
+        "developer-tools",
+        "finance",
+        "payments"
+      ]
+    },
+    {
+      "guid": "kiemtien247-free-web-tools",
+      "name": "KiemTien247 Free Developer and Creator Tools",
+      "description": "Open-source static suite of zero-cost browser utilities including VietQR studio, A4 invoice generator, tax calculator, AI prompt architect, and live opportunity JSON feeds.",
+      "webpageUrl": {
+        "url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html"
+      },
+      "repositoryUrl": {
+        "url": "https://github.com/tranhoangtu-it/kiemtien247-store",
+        "wellKnown": "https://github.com/tranhoangtu-it/kiemtien247-store/blob/main/.well-known/funding-manifest-urls"
+      },
+      "licenses": [
+        "spdx:MIT"
+      ],
+      "tags": [
+        "developer-tools",
+        "finance",
+        "payments",
+        "productivity",
+        "web-development"
+      ]
+    }
+  ],
+  "funding": {
+    "channels": [
+      {
+        "guid": "open-collective",
+        "type": "payment-provider",
+        "address": "https://opencollective.com/tu-tran-hoang",
+        "description": "Global USD/EUR sponsorship and grant disbursement via Open Collective."
+      },
+      {
+        "guid": "vietcombank-vn",
+        "type": "bank",
+        "address": "Bank: Vietcombank (VCB) | Account: 9946611993 | Holder: TRAN HOANG TU",
+        "description": "Direct bank transfer (VND/USD wire) to Vietcombank account 9946611993."
+      }
+    ],
+    "plans": [
+      {
+        "guid": "floss-annual-grant",
+        "status": "active",
+        "name": "Annual Open-Source Maintenance & Security Grant",
+        "description": "Sustains full-time maintenance, security hardening, zero-dependency releases, and documentation across our open-source developer toolkits.",
+        "amount": 10000,
+        "currency": "USD",
+        "frequency": "yearly",
+        "channels": [
+          "open-collective",
+          "vietcombank-vn"
+        ]
+      },
+      {
+        "guid": "monthly-maintainer",
+        "status": "active",
+        "name": "Monthly Open-Source Maintainer Tier",
+        "description": "Supports ongoing issue triage, CI testing, and monthly feature releases.",
+        "amount": 500,
+        "currency": "USD",
+        "frequency": "monthly",
+        "channels": [
+          "open-collective",
+          "vietcombank-vn"
+        ]
+      },
+      {
+        "guid": "one-time-contribution",
+        "status": "active",
+        "name": "Flexible One-Time Contribution",
+        "description": "Any one-time grant or appreciation tip towards open-source maintenance.",
+        "amount": 0,
+        "currency": "USD",
+        "frequency": "one-time",
+        "channels": [
+          "open-collective",
+          "vietcombank-vn"
+        ]
+      }
+    ]
+  }
+}

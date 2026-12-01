@@ -19,8 +19,7 @@
         "url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/vietqr-generator.html"
       },
       "repositoryUrl": {
-        "url": "https://github.com/tranhoangtu-it/vietqr-mcp-toolkit",
-        "wellKnown": "https://github.com/tranhoangtu-it/vietqr-mcp-toolkit/blob/main/.well-known/funding-manifest-urls"
+        "url": "https://github.com/tranhoangtu-it/vietqr-mcp-toolkit"
       },
       "licenses": [
         "spdx:MIT"
@@ -41,8 +40,7 @@
         "url": "https://tranhoangtu-it.github.io/kiemtien247-store/tools/index.html"
       },
       "repositoryUrl": {
-        "url": "https://github.com/tranhoangtu-it/kiemtien247-store",
-        "wellKnown": "https://github.com/tranhoangtu-it/kiemtien247-store/blob/main/.well-known/funding-manifest-urls"
+        "url": "https://github.com/tranhoangtu-it/kiemtien247-store"
       },
       "licenses": [
         "spdx:MIT"
